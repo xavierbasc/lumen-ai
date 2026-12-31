@@ -11,11 +11,11 @@ Sin build, sin npm, sin CDN ni fuentes externas, sin cookies ni analítica.
 | `privacy.html`, `es/privacy.html` | Política de privacidad (URL que pide App Store Connect) |
 | `support.html`, `es/support.html` | Soporte: enlace a las issues del repo. **Sin email** a propósito |
 | `style.css` | Todos los estilos, compartidos por las seis páginas |
-| `img/` | Icono, favicon, imagen para redes (`og.jpg`) y capturas |
+| `img/` | Icono, favicon, imágenes para redes (`og-en.jpg`, `og-es.jpg`) y capturas |
 
 Todo se escribe **a mano**: no hay generador. Las rutas son relativas para que
 funcione igual en `/lumen-ai/` y en local (`python3 -m http.server` dentro de
-esta carpeta). Las únicas URL absolutas son las `hreflang` y `og:image`, que
+esta carpeta). Las únicas URL absolutas son las `hreflang`, `og:url` y `og:image`/`twitter:image`, que
 tienen que serlo.
 
 ## Diseño
@@ -45,7 +45,9 @@ Todas son de la app real. Las de `docs/screenshots/` se copian tal cual
 | `lesson-ohm-es.jpg` | `…/v2/lesson-katex-es-light.png` |
 | `related-lesson-en.jpg`, `related-lesson-es.jpg` | `…/v2/chat-card-en-dark.png`, `chat-card-es-light.png` |
 | `gradient-en.jpg`, `gradient-es.jpg` | `build/courses/ai-bach2/render/ai-bach2-gradiente-{en,es}-dark-03.png` |
-| `icon.png`, `apple-touch-icon.png`, `favicon.png`, `og.jpg` | `app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png` |
+| `icon.png`, `apple-touch-icon.png`, `favicon.png` | `app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png` |
+| `og-en.jpg`, `og-es.jpg` | `store/tools/og.html` del repo de la app: `python3 store/tools/render_og.py <web>/img` (Chrome sin ventana, 1200 × 630, < 300 KB). Cada página enlaza la de su idioma en `og:image` y `twitter:image` (`summary_large_image`), con medidas y `alt` |
+| `og.jpg` | La imagen para redes anterior (sólo el orbe, 1200 × 1200). Ya no la enlaza ninguna página; se deja sin borrar |
 
 Varias capturas tienen la interfaz en español (la voz, Visión › Matemáticas, el
 motor matemático); en la portada inglesa el pie lo dice.
