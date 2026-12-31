@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lumen — a personal assistant that lives on your iPhone</title>
+  <meta name="description" content="Lumen is a personal assistant for iPhone that runs entirely on the device, with no network: chat, verified math, real-time vision, voice conversation, courses and study tools.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0e12" media="(prefers-color-scheme: dark)">
+  <link rel="alternate" hreflang="en" href="https://xavierbasc.github.io/lumen-ai/">
+  <link rel="alternate" hreflang="es" href="https://xavierbasc.github.io/lumen-ai/es/">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lumen — a personal assistant that lives on your iPhone">
+  <meta property="og:description" content="Chat, verified math, real-time vision, voice and courses. Everything runs on the iPhone, with no network.">
+  <meta property="og:image" content="https://xavierbasc.github.io/lumen-ai/img/og.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.png" width="32" height="32" alt=""> Lumen</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#chat">Chat</a>
+      <a href="#vision">Vision</a>
+      <a href="#voice">Voice</a>
+      <a href="#learn">Learn</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <span aria-current="true" lang="en">EN</span>
+      <a href="es/" lang="es" hreflang="es">ES</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero paper" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow rise">Personal assistant for iPhone</p>
+        <h1 id="hero-title" class="rise d1">A light that never <em>leaves</em> your phone.</h1>
+        <p class="lede rise d2">Lumen chats, checks the math, sees through the camera, talks with you and teaches whole courses. <strong>Everything runs on your iPhone, with no network</strong> — nothing you say, show or write leaves the device.</p>
+        <div class="actions rise d3">
+          <span class="soon"><span class="dot" aria-hidden="true"></span>Coming soon to the App Store</span>
+          <a class="ghost" href="#chat">See what it does <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="promise rise d4">
+          <li>iOS 17 or later</li>
+          <li>English &amp; Spanish</li>
+          <li>No account</li>
+          <li>No network</li>
+        </ul>
+      </div>
+
+      <div class="orb-stage">
+        <div class="orb" role="img" aria-label="Lumen's voice orb, a small sun that turns cyan while listening, violet while thinking and amber while speaking.">
+          <span class="aura"></span>
+          <span class="rays"></span>
+          <span class="ring"></span>
+          <span class="core"></span>
+        </div>
+        <ul class="phases" aria-label="Voice phases">
+          <li class="p-listen">Listening</li>
+          <li class="p-think">Thinking</li>
+          <li class="p-speak">Speaking</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="chat" class="band" aria-labelledby="chat-title">
+    <div class="wrap feature">
+      <div class="copy">
+        <div class="head"><span class="num">01</span><h2 id="chat-title">Chat, with the math checked</h2></div>
+        <p>Conversations with <strong>Qwen3.5-2B</strong> through llama.cpp, accelerated with Metal. Each answer comes back in the language of the question, and your sessions are saved and searchable.</p>
+        <ul class="points">
+          <li style="--c: var(--speak)"><span><b>Verified math.</b> The result is computed by Lumen's own math engine, not guessed by the model. A card shows the steps: equations, percentages, fractions or derivatives.</span></li>
+          <li style="--c: var(--embed)"><span><b>Images.</b> The model really looks at them — it is multimodal — and you can keep asking about the same picture.</span></li>
+          <li style="--c: var(--norm)"><span><b>PDFs.</b> Read whole or by the passages that matter to your question, and the answer cites the page.</span></li>
+        </ul>
+      </div>
+      <div class="phones">
+        <figure class="phone"><img src="img/chat.jpg" width="390" height="844" loading="lazy" alt="Lumen chat: an answer about the capital of France, then a calculator card showing that 15% of 80 is 12."><figcaption>Calculator card</figcaption></figure>
+        <figure class="phone low"><img src="img/motor-matematico.jpg" width="390" height="844" loading="lazy" alt="The math engine solving 2x + 3 = 11 step by step: subtract 3 from both sides, divide by 2, x = 4."><figcaption>Math engine, step by step</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="vision" class="band paper" aria-labelledby="vision-title">
+    <div class="wrap feature flip">
+      <div class="copy">
+        <div class="head"><span class="num">02</span><h2 id="vision-title">Vision in real time</h2></div>
+        <p>Point the camera and Lumen tells you what is there — without sending a single frame anywhere.</p>
+        <ul class="points">
+          <li style="--c: var(--norm)"><span><b>Objects.</b> Live detection with <b>RF-DETR Nano</b>: labelled boxes that follow each object, at 15–20 detections per second on the Neural Engine.</span></li>
+          <li style="--c: var(--speak)"><span><b>The scene in words.</b> A sentence describing what the camera sees, written by Qwen3.5 with its image encoder.</span></li>
+          <li style="--c: var(--embed)"><span><b>Math with the camera.</b> Lumen reads printed or written problems and solves them.</span></li>
+          <li style="--c: var(--listen)"><span><b>Classify.</b> A small CIFAR-10 network of Lumen's own, with each stage of the network on screen.</span></li>
+        </ul>
+      </div>
+      <div class="phones">
+        <figure class="phone"><img src="img/vision-objetos.jpg" width="390" height="844" loading="lazy" alt="Vision, Objects mode: a café terrace under the Eiffel Tower with boxes labelled person, chair and dining table, and a written description of the scene."><figcaption>Objects + description</figcaption></figure>
+        <figure class="phone low"><img src="img/vision-matematicas.jpg" width="390" height="844" loading="lazy" alt="Vision, Math mode (Spanish interface): a printed exercise where Lumen reads 2x + 3 = 11 and 5x − 4 = 21 and answers x = 4 and x = 5."><figcaption>Math mode (Spanish UI)</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice" class="band" aria-labelledby="voice-title">
+    <div class="wrap feature">
+      <div class="copy">
+        <div class="head"><span class="num">03</span><h2 id="voice-title">Talk to it, hands-free</h2></div>
+        <p>A voice conversation around a small animated sun. It reacts to the sound it hears and the sound it makes, and changes colour with each phase: <strong>cyan</strong> while listening, <strong>violet</strong> while thinking, <strong>amber</strong> while speaking.</p>
+        <ul class="points">
+          <li style="--c: var(--listen)"><span><b>Listens</b> with Apple's speech recognition, on the device.</span></li>
+          <li style="--c: var(--speak)"><span><b>Speaks</b> with <b>F1 (Supertonic 3)</b> or with Apple's voices, including Enhanced voices and Personal Voice.</span></li>
+          <li style="--c: var(--think)"><span><b>Reads naturally.</b> Figures, dates, units and amounts are turned into words for the voice, while the chat keeps showing the numbers.</span></li>
+        </ul>
+        <p class="note">From the moment you stop talking to the first word of the reply: about 3.5–5 s on an iPhone 13 Pro. F1 needs iOS 18; on iOS 17 Lumen speaks with Apple's voices.</p>
+      </div>
+      <div class="phones">
+        <figure class="phone"><img src="img/voz-escuchando.jpg" width="390" height="844" loading="lazy" alt="Voice conversation (Spanish interface), listening phase: a pale blue orb with a ring of rays."><figcaption>Listening (Spanish UI)</figcaption></figure>
+        <figure class="phone low"><img src="img/voz-hablando.jpg" width="390" height="844" loading="lazy" alt="Voice conversation (Spanish interface), speaking phase: an amber sun, the question «Hola, ¿qué tal estás?» and Lumen's reply."><figcaption>Speaking (Spanish UI)</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="learn" class="band paper" aria-labelledby="learn-title">
+    <div class="wrap">
+      <div class="feature">
+        <div class="copy">
+          <div class="head"><span class="num">04</span><h2 id="learn-title">Learn, from school to university</h2></div>
+          <p>Courses in <strong>Mathematics, Physics, Technology and AI</strong>, from secondary school to university, in English and Spanish. Lessons with formulas typeset as in LaTeX, animated graphs, questions and narration.</p>
+          <ul class="subjects" aria-label="Subjects">
+            <li style="--c: var(--speak)">Mathematics</li>
+            <li style="--c: var(--listen)">Physics</li>
+            <li style="--c: var(--ember)">Technology</li>
+            <li style="--c: var(--think)">Artificial intelligence</li>
+          </ul>
+        </div>
+        <div class="copy">
+          <ul class="points">
+            <li style="--c: var(--speak)"><span><b>Numbers you can trust.</b> Worked examples show the math engine's steps, and every graph is computed on the device.</span></li>
+            <li style="--c: var(--norm)"><span><b>The chat points the way.</b> When a question touches a lesson, a “Related lesson” card appears under the answer.</span></li>
+            <li style="--c: var(--embed)"><span><b>Your own lessons.</b> From a topic, a PDF or your notes, written by the model on your iPhone.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="learn-grid">
+        <figure class="phone"><img src="img/learn-hub-en.jpg" width="552" height="1200" loading="lazy" alt="Courses screen: New lesson, Continue where you left off, filters for level and subject, and courses grouped by school year."><figcaption>Courses by level</figcaption></figure>
+        <figure class="phone"><img src="img/lesson-ohm-es.jpg" width="552" height="1200" loading="lazy" alt="A physics lesson in Spanish about Ohm's law, with the formulas V = IR and I = V/R typeset."><figcaption>Typeset formulas (Spanish)</figcaption></figure>
+        <figure class="sheet"><img src="img/gradient-en.jpg" width="687" height="1200" loading="lazy" alt="A lesson page on gradient descent: the loss curve (θ − 3)² + 1 and the points of each step walking down towards the minimum."><figcaption>Animated graph, AI course</figcaption></figure>
+        <figure class="phone"><img src="img/related-lesson-en.jpg" width="552" height="1200" loading="lazy" alt="Chat answer to “How does a neural network learn?” followed by two Related lesson cards with an Open lesson button."><figcaption>Related lesson cards</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="study" class="band" aria-labelledby="study-title">
+    <div class="wrap">
+      <div class="head"><span class="num">05</span><h2 id="study-title">Study, and listen to it</h2></div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">Summaries</span>
+          <h3>Books and notes, chapter by chapter</h3>
+          <p>Add PDFs, photos or text to a subject and Lumen summarises them, citing the pages it used.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Podcasts</span>
+          <h3>Learning podcasts made on the phone</h3>
+          <p>An episode about your material, with two voices, music and sound effects — written, voiced and mixed on the iPhone itself.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Model tab</span>
+          <h3>See the model from the inside</h3>
+          <p>A layer diagram with parameters, weights and quantization, an interactive tokenizer, and the math engine to use on its own.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Share with Lumen</span>
+          <h3>Bring things in from other apps</h3>
+          <p>Exported WhatsApp chats, <code>.eml</code> emails, PDFs, images, text and links.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Shortcuts &amp; Siri</span>
+          <h3>Actions for your shortcuts</h3>
+          <p>Ask a question, summarise, pull out the to-dos, or analyse a message.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Languages</span>
+          <h3>English and Spanish</h3>
+          <p>The interface follows your iPhone's language, and each answer comes in the language you asked in.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="numbers" class="band paper" aria-labelledby="numbers-title">
+    <div class="wrap">
+      <div class="head"><span class="num">06</span><h2 id="numbers-title">Measured on an iPhone 13 Pro</h2></div>
+      <p class="lede" style="margin-bottom:0">A15 chip, 6 GB of memory. Real measurements on one device, not promises for every iPhone.</p>
+      <div class="metrics">
+        <div class="metric"><span class="v">17.5–18.3<small>tok/s</small></span><span class="k">Chat generation, first token in ≈0.4 s</span></div>
+        <div class="metric"><span class="v">15–20<small>/s</small></span><span class="k">Live object detections</span></div>
+        <div class="metric"><span class="v">3.5–5<small>s</small></span><span class="k">From the end of your speech to the first audio, with F1</span></div>
+        <div class="metric"><span class="v">~830<small>MB</small></span><span class="k">Memory with chat and voice loaded</span></div>
+      </div>
+      <p class="note">On Lumen's own evaluation bank (500 questions, English and Spanish), Qwen3.5-2B scores 87.2 %.</p>
+    </div>
+  </section>
+
+  <section id="privacy" class="band" aria-labelledby="private-title">
+    <div class="wrap">
+      <div class="private">
+        <div>
+          <h2 id="private-title">Private by construction</h2>
+          <p>The models ship inside the app and run on the iPhone. There is no server to send anything to — so Lumen doesn't.</p>
+          <p><a href="privacy.html">Read the privacy policy</a></p>
+        </div>
+        <ul>
+          <li>No account, no sign-in</li>
+          <li>No analytics, no tracking, no ads</li>
+          <li>Speech recognition on the device only</li>
+          <li>Camera frames never leave the phone</li>
+          <li>Wikipedia search off by default</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="credits" class="band paper" aria-labelledby="credits-title">
+    <div class="wrap">
+      <div class="head"><span class="num">07</span><h2 id="credits-title">Built on open work</h2></div>
+      <p class="lede" style="margin-bottom:0">Lumen stands on these models and libraries. Their licence texts are in the app, under About › Licenses.</p>
+      <div class="table-scroll">
+        <table class="credits">
+          <thead><tr><th scope="col">Component</th><th scope="col">Role in Lumen</th><th scope="col">Licence</th></tr></thead>
+          <tbody>
+            <tr><td>Qwen3.5-2B<small>Alibaba Cloud</small></td><td class="role">Chat model, and its image encoder for describing images</td><td class="lic">Apache-2.0</td></tr>
+            <tr><td>llama.cpp / ggml<small>The ggml authors</small></td><td class="role">Runs the language model on the iPhone</td><td class="lic">MIT</td></tr>
+            <tr><td>RF-DETR Nano<small>Roboflow</small></td><td class="role">Real-time object detection</td><td class="lic">Apache-2.0</td></tr>
+            <tr><td>Supertonic 3<small>Supertone · Core ML conversion by FluidInference</small></td><td class="role">The F1 voice</td><td class="lic">OpenRAIL-M</td></tr>
+            <tr><td>KaTeX<small>Khan Academy and contributors</small></td><td class="role">Formula typesetting in lessons</td><td class="lic">MIT</td></tr>
+            <tr><td>zstd<small>Meta Platforms</small></td><td class="role">Compression</td><td class="lic">BSD-3-Clause</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Lumen · Coming soon to the App Store</span>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+      <a href="es/" hreflang="es" lang="es">Español</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
