@@ -68,6 +68,10 @@ desarrollo: cada tarjeta lleva «Coming soon» / «Próximamente», y la políti
 de privacidad describe las consultas web como próximas. Se quitan las
 etiquetas función a función, cuando esté en la app.
 
-Cuando la app salga a la venta, la píldora «Coming soon to the App Store» /
-«Muy pronto en el App Store» se cambia por el enlace a la ficha. No se menciona
-el precio en ninguna parte.
+Cuando la app salga, la píldora «Coming soon to the App Store — free» /
+«Muy pronto en el App Store, gratis» se cambia por el enlace a la ficha.
+
+**Lumen es gratis** (decisión de Javier del 2026-12-31, `notes/decisiones.md`
+→ «Precio»): la web lo dice en la portada (hero, píldora, franja, meta
+description) y en las preguntas de soporte. Nunca «para siempre»; las compras
+dentro de la app, sólo «no hay» mientras siga siendo cierto.
