@@ -56,6 +56,18 @@ Están en las seis páginas HTML. Cada cifra sale de `README.md` y
 `.claude/rules/STATE.md` del repo de la app, medida en un iPhone 13 Pro: si
 cambian allí, hay que cambiarlas aquí, en inglés y en español.
 
+**La web no nombra los componentes ni la arquitectura de la app** (petición de
+Javier, 2026-12-31): ni el modelo, ni las bibliotecas, ni el motor de
+inferencia, ni el detector, ni de dónde sale la voz F1; tampoco jerga como
+`tok/s`, tokens, parámetros o cuantización. Las cifras van en lenguaje de
+usuario. Las licencias de terceros están en la app (Acerca de › Licencias),
+que es donde obligan; la web no tiene sección de créditos.
+
+La sección «Everyday help» / «Para el día a día» describe funciones en
+desarrollo: cada tarjeta lleva «Coming soon» / «Próximamente», y la política
+de privacidad describe las consultas web como próximas. Se quitan las
+etiquetas función a función, cuando esté en la app.
+
 Cuando la app salga a la venta, la píldora «Coming soon to the App Store» /
 «Muy pronto en el App Store» se cambia por el enlace a la ficha. No se menciona
 el precio en ninguna parte.
