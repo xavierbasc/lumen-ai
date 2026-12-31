@@ -135,8 +135,17 @@ a:hover { text-decoration-thickness: 2px; }
 .lang a:hover { color: var(--ink); }
 
 @media (max-width: 760px) {
-  .nav { display: none; }
+  /* En móvil el menú baja a una segunda fila que se desliza: ninguna opción desaparece. */
+  .top .wrap { flex-wrap: wrap; row-gap: 0; }
   .lang { margin-left: auto; }
+  .nav {
+    order: 3; flex: 0 0 100%; min-width: 0; padding-bottom: 0.45rem;
+    gap: 1.15rem; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav { -webkit-mask-image: linear-gradient(to right, #000 88%, transparent); mask-image: linear-gradient(to right, #000 88%, transparent); }
+  .nav a { white-space: nowrap; flex: none; }
+  html section { scroll-margin-top: 110px; }
 }
 
 /* ---------- Hero ---------- */
