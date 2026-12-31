@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Privacy policy — Lumen: Offline AI Assistant</title>
-  <meta name="description" content="Lumen collects no data. Everything is processed on your iPhone, with no network and no account.">
+  <meta name="description" content="Lumen collects no data. The AI runs on your iPhone with no account; optional web lookups send only the question.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0c0e12" media="(prefers-color-scheme: dark)">
@@ -40,7 +40,7 @@
     <p class="meta">Last updated: 31 December 2026</p>
 
     <div class="summary">
-      <p>Lumen does all of its work on your iPhone. It has no account, no server, no analytics and no advertising. What you type, say, photograph or share with it is processed on the device and is not sent to us or to anyone else.</p>
+      <p>Lumen's AI runs on your iPhone. It has no account, no server of its own, no analytics and no advertising. Your conversations, recordings, photos and documents are processed on the device and are not sent to us or to anyone else. Web lookups are optional: when Lumen uses them, only the question goes out.</p>
     </div>
 
     <h2>What Lumen does not do</h2>
@@ -48,7 +48,19 @@
       <li><strong>It does not collect personal data.</strong> We receive nothing from the app: no messages, no recordings, no images, no documents, no usage statistics.</li>
       <li><strong>It does not need an account.</strong> There is nothing to sign up for or sign in to.</li>
       <li><strong>It does not track you.</strong> No analytics, no advertising identifiers, no third-party tracking code, no cookies.</li>
-      <li><strong>It does not connect to a server.</strong> The language model, the vision models and the voice ship inside the app and run on the iPhone. Lumen's Wikipedia search is off by default and, if you turn it on, it only searches a knowledge pack stored on the device.</li>
+      <li><strong>It does not send your conversation anywhere.</strong> The language model, the vision models and the voice ship inside the app and run on the iPhone, with no network. The only exception is the optional web lookups described below, which send just the question.</li>
+    </ul>
+
+    <h2 id="web">Optional web lookups <span class="soon-tag">Coming soon</span></h2>
+    <p>Web lookups are being added to Lumen and are not in the current version, which makes no network requests. This is how they will work:</p>
+    <ul>
+      <li><strong>Only the question goes out.</strong> When a question needs fresh information, Lumen says so and sends the lookup — for example “weather tomorrow” or the name of a place — never your conversation, your attachments or anything else you have written.</li>
+      <li><strong>Facts, definitions and recipes</strong> are looked up on Wikimedia projects (Wikipedia, Wikidata, Wiktionary, Wikibooks) and other open sources. These requests go to their servers, under their own privacy policies.</li>
+      <li><strong>Weather</strong> comes from Apple WeatherKit: Lumen sends the location the forecast is for.</li>
+      <li><strong>Places, addresses and routes</strong> come from Apple Maps: Lumen sends the search and, to find what is near you, your location.</li>
+      <li><strong>Product searches and messages</strong> are not sent by Lumen: it opens Amazon's search, or Messages or WhatsApp with the text ready, and you decide what to do there.</li>
+      <li><strong>No identifiers.</strong> Lumen adds no account, name or advertising identifier to these requests. As with any internet request, the service receives your device's IP address.</li>
+      <li><strong>You can turn web lookups off</strong> in Lumen's Settings. The AI keeps working without them.</li>
     </ul>
 
     <h2>Where your data lives</h2>
@@ -60,6 +72,7 @@
       <li><strong>Microphone</strong> — so you can talk to Lumen. Audio is processed on the iPhone.</li>
       <li><strong>Speech recognition</strong> — Lumen uses Apple's speech recognition in on-device mode only, so your voice is not sent to a server. If on-device recognition is not available for your language, Lumen tells you instead of falling back to a server.</li>
       <li><strong>Photos and files</strong> — only the images and documents you choose to attach or share.</li>
+      <li><strong>Location</strong> <span class="soon-tag">Coming soon</span> — asked “while using the app”, and used only for the weather and for places near you.</li>
     </ul>
     <p>You can refuse or withdraw any of these permissions in the iOS Settings app; the rest of Lumen keeps working.</p>
 
